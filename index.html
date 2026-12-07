@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b55">
+  <meta name="description" content="An interactive SPA101 Introduction to Spanish study hub with clear notes, practice quizzes, answer explanations, and exam revision PDFs.">
+  <title>SPA101 Study Hub | Spanish, made clearer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="SPA101 Study Hub home">
+      <span class="brand-mark" aria-hidden="true"><span>U</span></span>
+      <span class="brand-copy"><strong>SPA101</strong><small>STUDY HUB</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="home" aria-current="page">Home</button>
+      <button class="nav-link" data-view="notes">Notes</button>
+      <button class="nav-link" data-view="quiz">Quiz</button>
+    </nav>
+    <a class="top-cta" href="#quiz" data-go="quiz">Start a quiz <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="main-content">
+    <section id="home-view" class="view active-view">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR SPA101 REVISION SPACE</p>
+          <h1>Spanish, made<br><em>clearer.</em></h1>
+          <p class="hero-lede">The key ideas from your course notes and past papers, organized for focused revision. Learn a little, practise a little, and see what sticks.</p>
+          <div class="hero-actions">
+            <button class="button button-gold" data-go="notes">Explore the notes <span aria-hidden="true">→</span></button>
+            <button class="button button-outline" data-go="quiz">Try a quick quiz</button>
+          </div>
+          <div class="hero-meta"><span class="meta-icon">✦</span> Built around the SPA101 exam format <span class="meta-divider">·</span> Self-paced practice</div>
+        </div>
+        <div class="hero-visual" aria-label="Study progress illustration">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="hero-sun"></div>
+          <div class="hero-note note-a"><span class="note-mark">¿</span><span><b>Study smart</b><small>One topic at a time</small></span></div>
+          <div class="hero-note note-b"><span class="checkmark">✓</span><span><b>Practise often</b><small>Build your confidence</small></span></div>
+          <div class="hero-stamp"><span>¡VAMOS!</span><small>YOU'VE GOT THIS</small></div>
+          <div class="visual-label">INTRODUCCIÓN<br>A ESPAÑOL</div>
+        </div>
+      </div>
+
+      <section class="quick-stats" aria-label="Study hub contents">
+        <div><span class="stat-num">05</span><span class="stat-label">exam sections</span></div>
+        <div><span class="stat-num">12+</span><span class="stat-label">topics to review</span></div>
+        <div><span class="stat-num">∞</span><span class="stat-label">tries to practise</span></div>
+        <div class="stat-note">Small steps<br>make progress.</div>
+      </section>
+
+      <section class="start-section section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">CHOOSE YOUR NEXT STEP</p><h2>Pick up where you are.</h2></div>
+          <p>Build a strong foundation, then check your understanding with quick questions.</p>
+        </div>
+        <div class="path-cards">
+          <button class="path-card notes-card" data-go="notes">
+            <span class="path-number">01 / NOTES</span><span class="path-icon icon-notes" aria-hidden="true">Aa</span>
+            <span class="path-title">Review the essentials</span><span class="path-desc">Clear explanations, quick examples, and the vocabulary most useful for SPA101.</span>
+            <span class="path-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="path-card quiz-card" data-go="quiz">
+            <span class="path-number">02 / PRACTICE</span><span class="path-icon icon-quiz" aria-hidden="true">✓</span>
+            <span class="path-title">Put it into practice</span><span class="path-desc">Answer at your pace. Get instant feedback and short explanations after each choice.</span>
+            <span class="path-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+      <section class="download-strip section-wrap">
+        <div><p class="eyebrow">YOUR ORIGINAL MATERIALS</p><h2>Keep the PDFs close.</h2><p>Open or download the complete study guide and practice set used to build this site.</p></div>
+        <div class="download-actions"><a href="assets/SPA101_Study_Guide.pdf" download>Study guide <span>↓</span></a><a href="assets/SPA101_Practice_Questions.pdf" download>Practice questions <span>↓</span></a></div>
+      </section>
+    </section>
+
+    <section id="notes-view" class="view">
+      <div class="page-intro notes-intro">
+        <div><p class="eyebrow">SPA101 / FIELD NOTES</p><h1>Notes for a<br><em>stronger start.</em></h1><p>Browse the core ideas by topic. Each note is designed to be quick to scan and easy to come back to.</p></div>
+        <div class="intro-side"><span class="intro-number">01</span><span class="intro-caption">LEARN THE<br>BUILDING BLOCKS</span></div>
+      </div>
+      <div class="notes-layout section-wrap">
+        <aside class="notes-sidebar" aria-label="Note topics">
+          <p class="sidebar-label">IN THIS SECTION</p>
+          <button class="topic-link active" data-topic="exam">Exam overview <span>01</span></button>
+          <button class="topic-link" data-topic="verbs">Verbs & sentence building <span>02</span></button>
+          <button class="topic-link" data-topic="people">People & family <span>03</span></button>
+          <button class="topic-link" data-topic="likes">Likes & free time <span>04</span></button>
+          <button class="topic-link" data-topic="routine">Routine, time & numbers <span>05</span></button>
+          <button class="topic-link" data-topic="places">Food, home & places <span>06</span></button>
+          <button class="topic-link" data-topic="reading">Reading & composition <span>07</span></button>
+          <div class="sidebar-tip"><span>TIP</span><p>Study actively: cover the example, recall the pattern, then check yourself.</p></div>
+        </aside>
+        <div class="notes-content">
+          <div class="notes-toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><input id="note-search" type="search" placeholder="Find a word or topic…" aria-label="Search notes"></label><span class="notes-count">7 TOPICS</span></div>
+          <article class="note-panel active" data-note="exam">
+            <div class="note-heading"><span class="note-index">01</span><div><p class="eyebrow">START HERE</p><h2>What to expect</h2></div></div>
+            <p class="note-lede">The December 2026 student information describes a two-hour paper with five questions. The exact mark total varies in the supplied papers, so follow the instructions on the exam you sit.</p>
+            <div class="exam-grid">
+              <div class="exam-tile"><b>01</b><strong>Composition</strong><span>Write at least 120 words in Spanish.</span></div>
+              <div class="exam-tile"><b>02</b><strong>Reading</strong><span>Answer in complete Spanish sentences, using details from the passage.</span></div>
+              <div class="exam-tile"><b>03</b><strong>Multiple choice</strong><span>Choose the word or form that fits the sentence.</span></div>
+              <div class="exam-tile"><b>04</b><strong>Person description</strong><span>Turn the supplied cues into complete sentences; write numbers in words.</span></div>
+              <div class="exam-tile"><b>05</b><strong>Dialogue</strong><span>Complete the conversation using the word bank as instructed.</span></div>
+            </div>
+            <div class="callout"><span class="callout-mark">!</span><p><strong>Exam habit:</strong> Answer every part. Use complete sentences when asked, and write numbers as Spanish words whenever the instructions say so.</p></div>
+            <h3>A simple two-hour rhythm</h3><p>Scan the paper first, collect quick marks on multiple choice and dialogue items, and reserve focused time for reading and the 120-word composition. Leave a few minutes to check agreement, accents, and unanswered parts.</p>
+          </article>
+          <article class="note-panel" data-note="verbs">
+            <div class="note-heading"><span class="note-index">02</span><div><p class="eyebrow">THE VERB ENGINE</p><h2>Verbs & sentence building</h2></div></div>
+            <p class="note-lede">Spanish verbs change their endings to match who does the action. First find the subject; then choose the matching form.</p>
+            <h3>Regular present-tense endings</h3>
+            <div class="conjugation-table" role="table" aria-label="Present tense verb endings"><div class="table-row table-head"><span>Subject</span><span>-AR hablar</span><span>-ER comer</span><span>-IR vivir</span></div><div class="table-row"><span>yo</span><span>hablo</span><span>como</span><span>vivo</span></div><div class="table-row"><span>tú</span><span>hablas</span><span>comes</span><span>vives</span></div><div class="table-row"><span>él/ella/Ud.</span><span>habla</span><span>come</span><span>vive</span></div><div class="table-row"><span>nosotros/as</span><span>hablamos</span><span>comemos</span><span>vivimos</span></div><div class="table-row"><span>ellos/ellas/Uds.</span><span>hablan</span><span>comen</span><span>viven</span></div></div>
+            <div class="rule-row"><div><span class="rule-chip">-AR</span><p>-o · -as · -a · -amos · -an</p></div><div><span class="rule-chip">-ER</span><p>-o · -es · -e · -emos · -en</p></div><div><span class="rule-chip">-IR</span><p>-o · -es · -e · -imos · -en</p></div></div>
+            <h3>Essential irregular verbs</h3><div class="verb-cards"><div><b>ser</b><span>soy · eres · es · somos · son</span><small>identity, origin, job, description</small></div><div><b>estar</b><span>estoy · estás · está · estamos · están</span><small>location, temporary state</small></div><div><b>tener</b><span>tengo · tienes · tiene · tenemos · tienen</span><small>age, possession, family</small></div><div><b>ir</b><span>voy · vas · va · vamos · van</span><small>going somewhere</small></div></div>
+            <div class="example-band"><small>COMPARE</small><p><b>Ella es profesora.</b> (identity) <span>·</span> <b>Ella está en la escuela.</b> (location) <span>·</span> <b>Tiene treinta años.</b> (age)</p></div>
+            <h3>Three useful sentence checks</h3><ol class="clean-list"><li>Match the verb to the subject: <b>María y yo estudiamos.</b></li><li>Match adjectives to the person: <b>Mi madre es trabajadora.</b></li><li>After <b>querer</b> or <b>gustar</b> + activity, use the infinitive: <b>Quiero bailar. Me gusta leer.</b></li></ol>
+          </article>
+          <article class="note-panel" data-note="people">
+            <div class="note-heading"><span class="note-index">03</span><div><p class="eyebrow">PEOPLE & PERSONAL DETAILS</p><h2>People & family</h2></div></div>
+            <p class="note-lede">For a clear description, combine who someone is, what they are like, and one or two details about their life.</p>
+            <div class="phrase-grid"><div><small>NAME</small><b>Me llamo Ana.</b><span>My name is Ana.</span></div><div><small>AGE</small><b>Tengo veintidós años.</b><span>I am twenty-two.</span></div><div><small>ORIGIN</small><b>Soy de Jamaica.</b><span>I am from Jamaica.</span></div><div><small>NATIONALITY</small><b>Soy jamaicana.</b><span>I am Jamaican.</span></div><div><small>LOCATION</small><b>Vivo en Kingston.</b><span>I live in Kingston.</span></div><div><small>FAMILY SIZE</small><b>Hay cinco personas.</b><span>There are five people.</span></div></div>
+            <h3>Family words</h3><div class="vocab-cloud"><span>la madre / el padre</span><span>la hermana / el hermano</span><span>la hija / el hijo</span><span>la abuela / el abuelo</span><span>la tía / el tío</span><span>la prima / el primo</span><span>la esposa / el esposo</span><span>la sobrina / el sobrino</span></div>
+            <h3>Describe with <i>ser</i> and <i>tener</i></h3><div class="split-examples"><div><b>ser + adjective</b><p>Es alta, amable y trabajadora.</p><small>She is tall, kind, and hardworking.</small></div><div><b>tener + feature</b><p>Tiene el pelo corto y los ojos negros.</p><small>She has short hair and dark eyes.</small></div></div>
+            <p class="soft-note">Adjectives usually agree: <b>alto / alta</b>; <b>trabajador / trabajadora</b>; <b>altos / altas</b>.</p>
+            <h3>Professions & workplaces</h3><p><b>profesor/a</b> — escuela o universidad · <b>médico/a</b> — hospital o clínica · <b>abogado/a</b> — oficina o juzgado · <b>cocinero/a</b> — restaurante · <b>estudiante</b> — universidad.</p>
+          </article>
+          <article class="note-panel" data-note="likes">
+            <div class="note-heading"><span class="note-index">04</span><div><p class="eyebrow">GUSTOS Y TIEMPO LIBRE</p><h2>Likes & free time</h2></div></div>
+            <p class="note-lede">With <i>gustar</i>, the activity or thing is the grammatical subject. Choose <i>gusta</i> for one thing or an activity, and <i>gustan</i> for plural things.</p>
+            <div class="gustar-formula"><span>A mí</span><b>me</b><span class="formula-arrow">→</span><strong>gusta</strong><span>la música / bailar</span></div>
+            <div class="gustar-formula"><span>A ellas</span><b>les</b><span class="formula-arrow">→</span><strong>gustan</strong><span>los libros</span></div>
+            <div class="example-band"><small>NEGATIVE</small><p><b>No me gusta el café.</b> Put <i>no</i> before the pronoun.</p></div>
+            <h3>Hobby words</h3><div class="vocab-cloud"><span>bailar</span><span>nadar</span><span>leer</span><span>correr</span><span>jugar al fútbol</span><span>escuchar música</span><span>mirar películas</span><span>cocinar</span><span>ir a la playa</span><span>salir con mi familia</span></div>
+            <div class="two-note"><div><b>A mí también.</b><span>Me too.</span></div><div><b>A mí tampoco.</b><span>Me neither.</span></div><div><b>Me encanta leer.</b><span>I love reading.</span></div></div>
+          </article>
+          <article class="note-panel" data-note="routine">
+            <div class="note-heading"><span class="note-index">05</span><div><p class="eyebrow">RUTINA, HORA Y FECHA</p><h2>Routine, time & numbers</h2></div></div>
+            <p class="note-lede">Use time words to make a routine easy to follow. Keep the time expression and action together in your sentence.</p>
+            <div class="routine-line"><div><b>Me levanto</b><span>wake up</span></div><i>→</i><div><b>desayuno</b><span>have breakfast</span></div><i>→</i><div><b>trabajo / estudio</b><span>work / study</span></div><i>→</i><div><b>ceno</b><span>have dinner</span></div></div>
+            <div class="vocab-cloud"><span>por la mañana</span><span>al mediodía</span><span>por la tarde</span><span>por la noche</span><span>después</span><span>todos los días</span><span>a veces</span></div>
+            <h3>What time is it?</h3><div class="time-grid"><div><b>Es la una.</b><span>1:00</span></div><div><b>Son las tres y cuarto.</b><span>3:15</span></div><div><b>Son las seis y media.</b><span>6:30</span></div><div><b>Son las diez menos cuarto.</b><span>9:45</span></div></div><p class="soft-note">One o'clock is <b>es la una</b>; other hours use <b>son las</b>. “At what time?” is <b>¿A qué hora?</b> and the reply begins <b>a la / a las</b>.</p>
+            <h3>Numbers you will use often</h3><div class="number-ribbon"><span><b>16</b> dieciséis</span><span><b>22</b> veintidós</span><span><b>31</b> treinta y uno</span><span><b>47</b> cuarenta y siete</span><span><b>63</b> sesenta y tres</span></div><p><b>Mi cumpleaños es el cinco de marzo.</b> Write ages with <i>tener</i>: <b>Tengo treinta y dos años.</b> If told to write numbers in words, avoid digits.</p>
+          </article>
+          <article class="note-panel" data-note="places">
+            <div class="note-heading"><span class="note-index">06</span><div><p class="eyebrow">LA CASA & LA COMUNIDAD</p><h2>Food, home & places</h2></div></div>
+            <p class="note-lede">In home and festival passages, watch for rooms, locations, people, activities, and what the family eats or drinks.</p>
+            <h3>At home & around town</h3><div class="vocab-cloud"><span>la sala — living room</span><span>el dormitorio — bedroom</span><span>la cocina — kitchen</span><span>el comedor — dining room</span><span>el baño — bathroom</span><span>la biblioteca — library</span><span>el hospital — hospital</span><span>el mercado — market</span><span>la farmacia — pharmacy</span><span>la universidad — university</span></div>
+            <h3>Where is it?</h3><p>Use <i>estar</i> for location: <b>La cocina está al lado del comedor.</b></p><div class="vocab-cloud"><span>al lado de — beside</span><span>encima de — on top</span><span>debajo de — under</span><span>entre — between</span><span>detrás de — behind</span><span>delante de — in front</span><span>a la derecha — to the right</span><span>cerca de — near</span></div>
+            <div class="example-band"><small>HAY VS ESTÁ</small><p><b>Hay una cocina.</b> There is a kitchen. <span>·</span> <b>La cocina está junto a la sala.</b> The kitchen is next to the living room.</p></div>
+            <h3>Food & drink</h3><div class="vocab-cloud"><span>el pollo</span><span>el pescado</span><span>el arroz</span><span>las verduras</span><span>la fruta</span><span>el pan</span><span>el agua</span><span>la limonada</span><span>el café</span><span>el ceviche</span></div>
+          </article>
+          <article class="note-panel" data-note="reading">
+            <div class="note-heading"><span class="note-index">07</span><div><p class="eyebrow">READ, ANSWER, WRITE</p><h2>Reading & composition</h2></div></div>
+            <h3>Reading: find the evidence</h3><ol class="clean-list"><li>Identify what the question asks: age, origin, job, place, number, trait, or activity.</li><li>Find the matching sentence in the passage. Keep family relationships straight.</li><li>Reuse the question's grammar in a full answer: <b>¿Dónde vive? → Vive en Lima.</b></li><li>Answer every part. If asked for two activities, include two; do not add unsupported facts.</li></ol>
+            <div class="example-band"><small>ANSWER FRAME</small><p><b>Se llama…</b> · <b>Tiene… años.</b> · <b>Es de…</b> · <b>Vive en…</b> · <b>Le gusta…</b></p></div>
+            <h3>Composition: aim for 120–140 words</h3><p>Plan in short paragraphs. Introduce yourself, describe your personality and appearance, talk about your family and one relative, explain your study or work day, then add hobbies, food, and a Spanish-speaking destination you would like to visit.</p>
+            <div class="composition-check"><span>✓</span><div><b>Before you finish</b><p>Check word count, every requested point, verb endings, adjective agreement, accents, paragraphs, and numbers written as words when required.</p></div></div>
+            <div class="download-inline"><span>Want the complete version?</span><a href="assets/SPA101_Study_Guide.pdf" download>Download the study guide <b>↓</b></a></div>
+          </article>
+          <div id="search-empty" class="search-empty" hidden>No matching notes yet. Try a different word or topic.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz-view" class="view">
+      <div class="page-intro quiz-intro">
+        <div><p class="eyebrow">SPA101 / PRACTICE LAB</p><h1>Test what<br>you <em>know.</em></h1><p>Short, focused questions. Instant feedback. No pressure—take another round whenever you're ready.</p></div>
+        <div class="quiz-badge"><span>REVIEW</span><b>+</b><span>REPEAT</span></div>
+      </div>
+      <div class="quiz-shell section-wrap">
+        <div class="quiz-heading-row"><div><p class="eyebrow">QUICK QUIZ / 10 QUESTIONS</p><h2>Build your confidence.</h2></div><div class="quiz-score-pill"><span class="score-dot"></span><span id="score-live">0 correct</span></div></div>
+        <div class="quiz-progress"><div class="progress-track"><span id="progress-fill"></span></div><div class="progress-label"><span id="question-count">Question 1 of 10</span><span id="progress-percent">0%</span></div></div>
+        <div class="quiz-card" id="quiz-card">
+          <div class="quiz-card-top"><span class="question-tag" id="question-tag">VERBS</span><span class="question-mark" id="question-mark">01</span></div>
+          <h3 id="question-text">Loading question…</h3>
+          <div class="answer-list" id="answer-list" role="group" aria-label="Answer choices"></div>
+          <div class="feedback-box" id="feedback-box" aria-live="polite" hidden></div>
+          <div class="quiz-controls"><button class="text-button" id="skip-button">Skip this one</button><button class="button button-blue" id="next-button" disabled>Check answer <span>→</span></button></div>
+        </div>
+        <div class="quiz-footer-note"><span>✦</span><p>Keep going. A missed question is a useful clue about what to review next.</p></div>
+        <div class="quiz-result" id="quiz-result" hidden></div>
+        <div class="quiz-library"><div><p class="eyebrow">KEEP REVISING</p><h3>Want the full question set?</h3><p>Download the complete practice paper with an answer key and extra drills.</p></div><a class="button button-outline-dark" href="assets/SPA101_Practice_Questions.pdf" download>Get the practice PDF <span>↓</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand"><span class="footer-mark">U</span><span><b>SPA101 STUDY HUB</b><small>A little practice goes a long way.</small></span></div><p>Independent study companion · UCC-inspired colours · Not an official UCC website.</p><a href="#home" data-go="home">Back to top ↑</a></footer>
+</body>
+</html>
